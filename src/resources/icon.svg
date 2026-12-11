@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Shopping</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#ffffff" filter="url(#shadow)"/>
+
+  <circle cx="470" cy="352" r="78" fill="#f59e0b"/>
+  <circle cx="598" cy="330" r="96" fill="#ef4444"/>
+  <path d="M598 238 Q608 196 650 190" fill="none" stroke="#047857" stroke-width="22" stroke-linecap="round"/>
+  <path d="M214 300 H282 Q316 300 324 334 L394 636 Q402 668 436 668 H702" fill="none" stroke="#047857" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 390 H784 Q814 390 806 420 L756 580 Q746 610 714 610 H382 Z" fill="#10b981"/>
+  <circle cx="450" cy="762" r="46" fill="#047857"/>
+  <circle cx="672" cy="762" r="46" fill="#047857"/>
+</svg>

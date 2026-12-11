@@ -1,0 +1,74 @@
+[package]
+name = "shopping"
+version = "0.1.0"
+description = "Grocery shopping lists from Biedronka leaflets"
+edition = "2021"
+publish = false
+
+[lib]
+name = "shopping_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+test = false
+doctest = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+libc = "0.2"
+mysql = { version = "28", default-features = false, features = ["minimal-rust", "buffer-pool"] }
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-core-foundation = "0.3"
+objc2-core-graphics = "0.3"
+objc2-core-video = "0.3"
+objc2-foundation = "0.3"
+objc2-image-io = "0.3"
+objc2-vision = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+ureq = "3"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[test]]
+name = "storage_paths"
+path = "../tests/backend/storage/paths.rs"
+
+[[test]]
+name = "storage_database"
+path = "../tests/backend/storage/database.rs"
+
+[[test]]
+name = "promo_parse"
+path = "../tests/backend/promo/parse.rs"
+
+[[test]]
+name = "promo_merge"
+path = "../tests/backend/promo/merge.rs"
+
+[[test]]
+name = "promo_category"
+path = "../tests/backend/promo/category.rs"
+
+[[test]]
+name = "promo_pictures"
+path = "../tests/backend/promo/pictures.rs"
+
+[[test]]
+name = "promo_validity"
+path = "../tests/backend/promo/validity.rs"
+
+[[test]]
+name = "lists_export"
+path = "../tests/backend/lists/export.rs"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = true
